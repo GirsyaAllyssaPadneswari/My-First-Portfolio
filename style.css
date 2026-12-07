@@ -1,0 +1,154 @@
+body {
+  background-color:rgb(83, 92, 145);
+}
+
+.Logo img {
+  width: 80px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background-color: rgb(7, 15, 43);
+  border-radius: 0 35px;
+  border-bottom: 10px solid rgb(27, 26, 85);
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+  gap: 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: rgb(146, 144, 195);
+  font-weight: regular;
+  transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+  color: #ffffff;
+}
+
+header .btn button {
+  background-color: rgb(83, 92, 145);
+  color: #ffffff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 0 15px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+header .btn button:hover {
+  background-color: rgb(146, 144, 195);
+}
+
+.hero {
+  font-size: larger;
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    color:aliceblue
+  
+}
+
+.hero img {
+  width: 450px
+}
+
+#about{
+  color: #fdfcfc;
+  background-color:rgb(7, 15, 43);
+  padding: 35px;
+  display: flex;
+  gap: 25px;
+}
+
+#about h1 {
+  color:rgb(145, 150, 216);
+}
+
+#about ul {
+  list-style: none;
+}
+
+.card {
+  background-color:rgb(146, 144, 195);
+  padding: 20px;
+  min-width: 300px;
+  border-left: 8px solid #535C91;
+  border-radius: 0 25px;
+}
+
+.right-about {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 15px;
+  width: 50%;
+}
+
+.girsya-span {
+    background-image:linear-gradient(to right,rgb(27, 26, 85),rgb(83, 92, 145), rgb(146, 144, 195));
+    padding: 6px 25px;
+    border-left: 12px solid rgb(7, 15, 43);
+    border-radius: 0 30px;
+}
+
+.btn-explore {
+    background-color: rgb(7, 15, 43);
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 0 0 0 25px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-explore:hover {
+    background-image: linear-gradient(to right, rgb(27, 26, 85), rgb(146, 144, 195));
+    transform: scale(0.90);
+    transition: ease 0.5s;
+}
+
+.card:hover {
+  transform: scale(0.90);
+  transition: ease 0.5s;
+}
+
+.left-about {
+  width:50%;
+  align-self: center;
+}
+
+#projects {
+  padding: 40px;
+}
+
+#projects h1 {
+  color:#fdfcfc
+}
+
+.project-cards {
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.project-card {
+  width: 300px;
+  border-left: 15px groove rgb(74, 73, 119);
+  border-radius: 0 0 0 40px;
+  background-color: rgb(146, 144, 195)
+}
+
+.project-card img {
+  width: 80%;
+}
